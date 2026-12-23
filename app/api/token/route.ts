@@ -16,8 +16,8 @@ export async function GET(req: NextRequest) {
     );
   }
 
-  const apiKey = "APIaMz2VKrmZgqW";
-  const apiSecret = "FwTe3T1huedW2AeV08ODXlu9uD1u9evrQA29ebQ5d1UE";
+  const apiKey = process.env.LIVEKIT_API_KEY;
+  const apiSecret = process.env.LIVEKIT_API_SECRET;
   const wsUrl = "wss://devmux-l0abrbfe.livekit.cloud";
 
   if (!apiKey || !apiSecret || !wsUrl) {
